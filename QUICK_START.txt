@@ -1,0 +1,35 @@
+═══════════════════════════════════════════════════════════════
+  ULLAS FITNESS - QUICK START (5 MINUTES)
+═══════════════════════════════════════════════════════════════
+
+1. SETUP SUPABASE
+   ✓ Go to supabase.com
+   ✓ Create free project
+   ✓ Run SQL from scripts/ folder in SQL Editor
+   ✓ Copy credentials to .env
+
+2. INSTALL & RUN
+   $ npm install
+   $ npm run dev
+   $ Open http://localhost:3000
+
+3. TEST
+   ✓ Fill workout form
+   ✓ Log a workout
+   ✓ See stats update
+   ✓ Click ⚡ to verify DB connection
+
+4. DEPLOY
+   ✓ Push to GitHub
+   ✓ Go to vercel.com → Import project
+   ✓ Add environment variables
+   ✓ Website goes live!
+
+═══════════════════════════════════════════════════════════════
+
+📖 Full setup: See SETUP.md
+🚀 Deployment: See DEPLOYMENT.md
+❓ Issues: Check browser console (F12)
+
+Congratulations! Your fitness website is ready! 🏋️
+═══════════════════════════════════════════════════════════════
